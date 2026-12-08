@@ -65,6 +65,8 @@ class Session:
     room: str | None        # "218", "online", None if empty
     source: str             # TableRef.name
     group: str | None = None  # meaning not confirmed yet
+    building: str | None = None
+    online_url: str | None = None
 
 
 @dataclass
